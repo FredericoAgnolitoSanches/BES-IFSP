@@ -1,0 +1,11 @@
+.margem{
+    margin: 20px;
+    padding: 20px;
+    border: 15px solid red;
+    box-shadow: -8px 9px 18px #808080;
+    border-radius: 20px;
+}
+
+.cor{
+    background-color: yellow;
+}

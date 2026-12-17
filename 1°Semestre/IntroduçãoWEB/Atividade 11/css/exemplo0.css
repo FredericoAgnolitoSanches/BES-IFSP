@@ -1,0 +1,34 @@
+body {
+    font-family: arial;
+    font-size: 150%;
+    background: #BBBBBB;
+}
+.titulo1 {
+    display: inline-block;
+}
+.menu {
+    float: right;
+}
+.principal {
+    background: white;
+    margin: 50px;
+    padding: 20px;
+    box-shadow: 5px 6px 8px #404040;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+.item {
+    display: inline-block;
+    padding: 20px;
+    background: orange;
+}
+.item:hover {
+    box-shadow: 3px 3px 3px #404040;
+}
+.rodape {
+    border-bottom: 1px #000000 solid;
+    text-align: right;
+    font-size: 80%;
+}

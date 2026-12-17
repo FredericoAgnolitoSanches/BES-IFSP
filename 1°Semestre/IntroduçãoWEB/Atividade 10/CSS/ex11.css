@@ -1,0 +1,10 @@
+.container {
+    width: 400px;
+    height: 500px;
+    border: 2px solid #000;
+    background-image: url('https://vasco.com.br/wp-content/themes/hpmais/assets/images/logo_vasco_2.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.3;
+}

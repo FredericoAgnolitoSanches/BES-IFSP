@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula sobre formulários</title>
+</head>
+<body>
+    <form action="https://httpbin.org/post"
+          method="post">
+        <fieldset id="cadastro">
+            <legend>Matricular Aluno</legend>
+                
+            <div> 
+                <label for="txtNome">Nome:</label>
+                <input type="text"
+                       name="cNome"
+                       id="txtNome"
+                       size="40"
+                       maxlength="50"
+                       placeholder="Digite seu nome"> 
+            </div>
+
+            <div>
+                <label for="txtEmail">Email:</label>
+                <input type="email"
+                       name="cEmail"
+                       id="txtEmail"
+                       size="40"
+                       maxlength="40"
+                       placeholder="Digite seu Email">
+            </div>
+
+            <div>
+                <label for="numIdade">Idade:</label>
+                <input type="number"
+                       name="cIdade" 
+                       id="numIdade"
+                       min="15"
+                       max="40"
+                       
+                       placeholder="Idade entre 15 e 40">
+            </div>
+            <div>
+                <label for="dNascimento">Data de nascimento:</label>
+                <input type="date"
+                       name="cDataNascimento"
+                       id="dNascimento">
+            </div>
+            
+            <div>Sexo: 
+                <input type="radio"
+                       name="cSexo"
+                       id="radioMasc"
+                       value="M">
+                <label for="radioMasc">Masculino</label>
+                
+                <input type="radio"
+                       checked
+                       name="cSexo"
+                       id="radioFem"
+                       value="F">
+                <label for="radioFem">Feminino</label>
+           </div>
+
+           <div>
+                <label for="dropEstado">Estado:</label>
+                <select name="cEstado" id="dropEstado">
+                    <optgroup label="Região Sudeste">
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="SP" selected>São Paulo</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="MG">Minas Gerais</option>
+                    </optgroup>
+                </select>
+            </div>
+
+            <div>Cidade:            
+                <input type="text"
+                       name="cCidade"
+                       list="listCidades">
+                       
+                <datalist id="listCidades">
+                    <option value="Rio de Janeiro"></option>
+                    <option value="São Paulo"></option>
+                    <option value="Vitória"></option>
+                    <option value="Belo Horizonte"></option>
+                </datalist>
+            </div>
+                
+            <div>
+                <label for="sVocê">Sobre você:</label> 
+                    <textarea name="cSobre"
+                              id="txtSobre"
+                              cols="45"
+                              rows="5"
+                              placeholder="Fale sobre você">
+                    </textarea>
+            </div>
+
+            <div>
+                <label for="">Cor da camiseta:</label>
+                <input type="color"
+                       name="cCor"
+                       id="escCor"
+                       value="#000000">
+            </div>
+                
+            <div>Nível de conhecimento em inglês:
+                Baixo <input type="range"
+                             min="0"
+                             max="10"
+                             step="2"> Alto
+            </div>
+                
+            <div>
+                <input type="checkbox"
+                       name="cNoticias"
+                       id="chkNoticias"
+                       checked>
+                Quero receber emails com notícias
+            </div>
+            <div>
+                <input type="submit" value="ENVIAR">
+            </div>
+
+            <div>
+                <input type="reset" value="APAGAR">
+            </div>
+
+            <div>
+                <img type="image" src="./botao-salvar-hi.png" width="150">
+            </div>
+
+            <input type="hidden" name="fred" id="curintia">
+            <br>
+            <div>
+                <input type="file" name="cFoto" id="envFoto">
+            </div>
+            
+            <div>
+                <input type="text" placeholder="QRB-001" name="codigo"
+                       title="O código deve possuir 3 letras maiúsculas, traço e 3 números."
+                       pattern="[A-Z]{3}-[0-9]{3}">
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.list-type {
+    list-style-type: circle;
+}
+.list-image {
+    list-style-image: url('cruz-de-malta-vasco.png');
+}
